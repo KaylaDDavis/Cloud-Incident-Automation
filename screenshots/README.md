@@ -1,0 +1,1 @@
+Screenshots demonstrating project functionality.
