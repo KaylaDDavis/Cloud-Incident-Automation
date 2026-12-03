@@ -1,2 +1,2 @@
 # Cloud-Incident-Automation
-Python-based cloud incident management system designed to automate incident classification, prioritization, routing, and infastructure monitoring.
+Python-based cloud incident management system featuring automated incident routing, severity classification, data validation, and batch processing.
